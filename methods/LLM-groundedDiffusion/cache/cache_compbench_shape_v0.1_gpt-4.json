@@ -1,0 +1,302 @@
+{
+    "The cubic dice and the cylindrical pencil were the tools of his favorite game": [
+        "[('a cubic dice', [120, 280, 100, 100]), ('a cylindrical pencil', [260, 300, 180, 40])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a rectangular phone and a teardrop phone charm": [
+        "[('a rectangular phone', [120, 100, 200, 350]), ('a teardrop phone charm', [330, 180, 80, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a circular clock and a triangular wall art": [
+        "[('a circular clock', [50, 80, 180, 180]), ('a triangular wall art', [300, 120, 160, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a cubic book and a cylindrical can of soup": [
+        "[('a cubic book', [50, 200, 180, 180]), ('a cylindrical can of soup', [280, 220, 140, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pentagonal yield sign and a pyramidal book stand": [
+        "[('a pentagonal yield sign', [30, 50, 200, 200]), ('a pyramidal book stand', [280, 260, 200, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big elephant and a small cricket": [
+        "[('a big elephant', [20, 120, 350, 370]), ('a small cricket', [400, 420, 60, 50])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big gorilla and a small monkey": [
+        "[('a big gorilla', [30, 120, 250, 340]), ('a small monkey', [320, 280, 150, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval coffee table and a square ottoman": [
+        "[('an oval coffee table', [120, 200, 272, 180]), ('a square ottoman', [300, 320, 150, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong zucchini and a teardrop plum": [
+        "[('an oblong zucchini', [30, 180, 280, 120]), ('a teardrop plum', [340, 200, 130, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The crescent curve and the diamond pattern were the highlights of the carpet design": [
+        "[('a crescent curve', [120, 180, 160, 120]), ('a diamond pattern', [300, 200, 140, 140])]\nBackground prompt: A realistic scene of a carpet design\nNegative prompt: "
+    ],
+    "a conical Christmas tree and a pentagonal tree skirt": [
+        "[('a conical Christmas tree', [156, 30, 200, 350]), ('a pentagonal tree skirt', [106, 380, 300, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The circular steering wheel with its triangular spokes and oblong rim controlled the conical car on the pentagonal road": [
+        "[('a circular steering wheel', [156, 50, 200, 200]), ('a conical car', [180, 300, 152, 120]), ('a pentagonal road', [100, 420, 312, 92])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pentagonal stop sign and a pyramidal sculpture": [
+        "[('a pentagonal stop sign', [30, 120, 180, 220]), ('a pyramidal sculpture', [280, 180, 200, 250])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong potato and a teardrop grapefruit": [
+        "[('an oblong potato', [50, 200, 200, 120]), ('a teardrop grapefruit', [300, 180, 160, 190])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong watermelon and a teardrop pear": [
+        "[('an oblong watermelon', [30, 200, 280, 180]), ('a teardrop pear', [340, 220, 120, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pentagonal badge and a pyramidal monument": [
+        "[('a pentagonal badge', [50, 180, 180, 180]), ('a pyramidal monument', [280, 120, 200, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big lion and a small mouse": [
+        "[('a big lion', [30, 120, 320, 340]), ('a small mouse', [380, 380, 80, 70])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong sweet potato and a teardrop blueberry": [
+        "[('an oblong sweet potato', [50, 200, 280, 120]), ('a teardrop blueberry', [370, 220, 90, 110])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a cubic dice and a triangular game piece": [
+        "[('a cubic dice', [80, 200, 150, 150]), ('a triangular game piece', [290, 220, 140, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pyramidal candle holder and a conical candle": [
+        "[('a pyramidal candle holder', [120, 280, 180, 200]), ('a conical candle', [320, 260, 80, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round bagel and a rectangular toaster": [
+        "[('a round bagel', [50, 180, 180, 180]), ('a rectangular toaster', [280, 160, 200, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small button and a big zipper": [
+        "[('a small button', [50, 200, 80, 80]), ('a big zipper', [200, 100, 260, 350])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a tall skyscraper and a short cabin": [
+        "[('a tall skyscraper', [50, 20, 180, 472]), ('a short cabin', [300, 320, 180, 172])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a tall basketball player and a small hat": [
+        "[('a tall basketball player', [120, 30, 272, 450]), ('a small hat', [300, 400, 80, 60])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small key and a big door": [
+        "[('a big door', [128, 50, 256, 412]), ('a small key', [200, 380, 60, 40])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a long bridge and a short fence": [
+        "[('a long bridge', [20, 280, 472, 120]), ('a short fence', [380, 350, 110, 90])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong sweet potato and a teardrop peach": [
+        "[('an oblong sweet potato', [50, 200, 200, 100]), ('a teardrop peach', [300, 180, 120, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a teardrop pendant and a pyramidal gemstone": [
+        "[('a teardrop pendant', [120, 80, 120, 200]), ('a pyramidal gemstone', [300, 150, 140, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval mirror and a rectangular painting": [
+        "[('an oval mirror', [50, 80, 180, 240]), ('a rectangular painting', [280, 100, 190, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a circular pendant light and a triangular corner shelf": [
+        "[('a circular pendant light', [176, 20, 160, 160]), ('a triangular corner shelf', [320, 280, 180, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The triangular sail and the square deck were the defining features of the sailboat": [
+        "[('a triangular sail', [180, 45, 152, 220]), ('a square deck', [156, 280, 200, 180])]\nBackground prompt: A realistic scene of a sailboat on water\nNegative prompt: "
+    ],
+    "a diamond pendant and a round bracelet": [
+        "[('a diamond pendant', [120, 80, 140, 200]), ('a round bracelet', [300, 220, 160, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small stop sign and a pyramidal paperweight": [
+        "[('a small stop sign', [50, 180, 120, 160]), ('a pyramidal paperweight', [280, 250, 140, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a spherical beach ball and a conical party hat": [
+        "[('a spherical beach ball', [50, 200, 200, 200]), ('a conical party hat', [300, 180, 150, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval pizza and a round pizza cutter": [
+        "[('an oval pizza', [56, 128, 400, 256]), ('a round pizza cutter', [380, 30, 100, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval bathtub and a square shower curtain": [
+        "[('an oval bathtub', [50, 250, 412, 200]), ('a square shower curtain', [156, 30, 200, 200])]\nBackground prompt: A realistic bathroom scene\nNegative prompt: "
+    ],
+    "a triangular slice of pizza and a pyramidal pizza box": [
+        "[('a triangular slice of pizza', [50, 280, 200, 180]), ('a pyramidal pizza box', [280, 200, 200, 250])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round bag and a square box": [
+        "[('a round bag', [50, 180, 180, 180]), ('a square box', [280, 200, 170, 170])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big sunflower and a small daisy": [
+        "[('a big sunflower', [30, 50, 250, 380]), ('a small daisy', [320, 280, 140, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round bagel and a rectangular bacon strip": [
+        "[('a round bagel', [120, 180, 160, 160]), ('a rectangular bacon strip', [300, 200, 180, 60])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a spherical ornament and a triangular tree topper": [
+        "[('a spherical ornament', [120, 280, 140, 140]), ('a triangular tree topper', [196, 60, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval coffee table and a square end table": [
+        "[('an oval coffee table', [120, 220, 272, 180]), ('a square end table', [410, 240, 90, 90])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pyramidal paperweight and a conical pen holder": [
+        "[('a pyramidal paperweight', [80, 280, 150, 150]), ('a conical pen holder', [290, 260, 140, 170])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The big house and the small cabin provided different types of accommodations": [
+        "[('the big house', [20, 120, 230, 280]), ('the small cabin', [290, 220, 180, 180])]\nBackground prompt: A realistic outdoor scene with accommodations\nNegative prompt: "
+    ],
+    "a big elephant and a small dog": [
+        "[('a big elephant', [20, 120, 320, 350]), ('a small dog', [360, 340, 130, 130])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval table and a square placemat": [
+        "[('an oval table', [56, 180, 400, 250]), ('a square placemat', [180, 240, 152, 152])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round balloon and a rectangular party invitation": [
+        "[('a round balloon', [50, 30, 180, 180]), ('a rectangular party invitation', [280, 200, 200, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small rug and a triangular end table": [
+        "[('a small rug', [120, 320, 272, 150]), ('a triangular end table', [200, 200, 112, 110])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small lion and a big horse": [
+        "[('a small lion', [50, 280, 150, 150]), ('a big horse', [250, 120, 240, 320])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a cubic Rubik's cube and a cylindrical pencil holder": [
+        "[(\"a cubic Rubik's cube\", [50, 180, 180, 180]), ('a cylindrical pencil holder', [290, 160, 160, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A triangular plane and a circular hot air balloon floated in the sky": [
+        "[('a triangular plane', [30, 80, 180, 140]), ('a circular hot air balloon', [280, 60, 190, 220])]\nBackground prompt: A realistic sky scene\nNegative prompt: "
+    ],
+    "The spherical planet and the crescent moon were the celestial bodies that fascinated him the most": [
+        "[('a spherical planet', [120, 150, 200, 200]), ('a crescent moon', [350, 80, 120, 120])]\nBackground prompt: A realistic scene of outer space with stars\nNegative prompt: "
+    ],
+    "a cubic sugar cube and a cylindrical salt shaker": [
+        "[('a cubic sugar cube', [120, 280, 100, 100]), ('a cylindrical salt shaker', [290, 260, 80, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pentagonal street sign and a pyramidal pyramid": [
+        "[('a pentagonal street sign', [30, 50, 180, 220]), ('a pyramidal pyramid', [260, 180, 230, 280])]\nBackground prompt: A realistic outdoor scene\nNegative prompt: "
+    ],
+    "a spherical snowball and a conical snowman hat": [
+        "[('a spherical snowball', [80, 280, 160, 160]), ('a conical snowman hat', [290, 200, 140, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The pyramidal roof and the triangular archway were the defining features of the ancient temple": [
+        "[('a pyramidal roof', [106, 48, 300, 180]), ('a triangular archway', [156, 228, 200, 240])]\nBackground prompt: An ancient temple exterior\nNegative prompt: "
+    ],
+    "The cubic bookshelf with its cylindrical legs and rectangular shelves held books in the oblong study": [
+        "[('a cubic bookshelf', [128, 100, 256, 312]), ('cylindrical legs', [138, 412, 30, 80]), ('cylindrical legs', [344, 412, 30, 80]), ('rectangular shelves', [138, 160, 236, 20]), ('rectangular shelves', [138, 240, 236, 20]), ('rectangular shelves', [138, 320, 236, 20]), ('books', [148, 180, 216, 60]), ('books', [148, 260, 216, 60])]\nBackground prompt: An oblong study\nNegative prompt: "
+    ],
+    "a tall lighthouse and a short bench": [
+        "[('a tall lighthouse', [180, 20, 152, 380]), ('a short bench', [60, 420, 200, 80])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The conical ice cream cone with its spherical scoop and triangular cone held a tasty treat in the diamond park": [
+        "[('a conical ice cream cone', [156, 120, 200, 280])]\nBackground prompt: A realistic scene of a diamond park\nNegative prompt: "
+    ],
+    "a pentagonal pencil sharpener and a cylindrical eraser": [
+        "[('a pentagonal pencil sharpener', [50, 180, 180, 180]), ('a cylindrical eraser', [280, 200, 160, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round muffin and a square muffin liner": [
+        "[('a round muffin', [156, 120, 200, 200]), ('a square muffin liner', [146, 110, 220, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big mountain and a small tree": [
+        "[('a big mountain', [20, 50, 472, 350]), ('a small tree', [380, 320, 100, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big tiger and a small kitten": [
+        "[('a big tiger', [20, 150, 280, 260]), ('a small kitten', [320, 280, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong squash and a teardrop nectarine": [
+        "[('an oblong squash', [50, 180, 200, 120]), ('a teardrop nectarine', [300, 200, 130, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a long snake and a short tree": [
+        "[('a long snake', [20, 350, 300, 60]), ('a short tree', [380, 280, 110, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a circular dining table and a triangular table runner": [
+        "[('a circular dining table', [56, 128, 400, 320]), ('a triangular table runner', [176, 168, 160, 240])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round peach and a rectangular bar of soap": [
+        "[('a round peach', [80, 180, 150, 150]), ('a rectangular bar of soap', [290, 200, 160, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oval picture and a rectangular frame": [
+        "[('an oval picture', [50, 80, 180, 220]), ('a rectangular frame', [280, 100, 180, 240])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The big elephant and the small mouse made an unlikely pair": [
+        "[('the big elephant', [20, 120, 320, 350]), ('the small mouse', [380, 400, 80, 70])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The conical hat and the crescent moon were the only things visible in the night sky": [
+        "[('a conical hat', [180, 200, 152, 180]), ('a crescent moon', [350, 50, 120, 120])]\nBackground prompt: A realistic night sky\nNegative prompt: "
+    ],
+    "a rectangular computer and a teardrop pendant": [
+        "[('a rectangular computer', [30, 180, 280, 200]), ('a teardrop pendant', [370, 150, 100, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong pear and a teardrop melon": [
+        "[('an oblong pear', [50, 180, 160, 220]), ('a teardrop melon', [280, 150, 180, 250])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The triangular slice and the round pizza were the only options on the menu": [
+        "[('a triangular pizza slice', [50, 180, 180, 180]), ('a round pizza', [280, 160, 200, 200])]\nBackground prompt: A realistic scene of a menu display\nNegative prompt: "
+    ],
+    "a conical wizard hat and a spherical crystal wand": [
+        "[('a conical wizard hat', [50, 180, 200, 220]), ('a spherical crystal wand', [300, 200, 160, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong carrot and a teardrop grape": [
+        "[('an oblong carrot', [50, 180, 200, 60]), ('a teardrop grape', [300, 200, 80, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a cubic block and a cylindrical container of hand cream": [
+        "[('a cubic block', [50, 200, 180, 180]), ('a cylindrical container of hand cream', [280, 180, 160, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The diamond window and the rectangular door were the only openings in the otherwise blank wall": [
+        "[('a diamond window', [180, 120, 152, 152]), ('a rectangular door', [200, 300, 112, 212])]\nBackground prompt: A realistic scene of a blank wall\nNegative prompt: "
+    ],
+    "a small keychain and a big set of keys": [
+        "[('a small keychain', [50, 200, 120, 120]), ('a big set of keys', [280, 150, 200, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small bathtub and a rectangular bath mat": [
+        "[('a small bathtub', [50, 120, 280, 200]), ('a rectangular bath mat', [100, 340, 220, 120])]\nBackground prompt: A realistic bathroom scene\nNegative prompt: "
+    ],
+    "a big bear and a small squirrel": [
+        "[('a big bear', [30, 120, 280, 340]), ('a small squirrel', [350, 280, 120, 130])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pentagonal badge and a pyramidal award statue": [
+        "[('a pentagonal badge', [50, 180, 180, 180]), ('a pyramidal award statue', [280, 120, 180, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a pentagonal caution sign and a pyramidal vase": [
+        "[('a pentagonal caution sign', [50, 80, 180, 220]), ('a pyramidal vase', [290, 200, 170, 260])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a cubic block and a triangular building set": [
+        "[('a cubic block', [50, 280, 180, 180]), ('a triangular building set', [280, 260, 190, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "an oblong cucumber and a teardrop plum": [
+        "[('an oblong cucumber', [30, 180, 220, 80]), ('a teardrop plum', [300, 200, 120, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a small eraser and a cylindrical pen": [
+        "[('a small eraser', [50, 300, 120, 80]), ('a cylindrical pen', [220, 280, 240, 40])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a spherical globe and a conical pencil sharpener": [
+        "[('a spherical globe', [50, 120, 200, 200]), ('a conical pencil sharpener', [300, 280, 120, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round cinnamon roll and a round toaster pastry": [
+        "[('a round cinnamon roll', [80, 180, 160, 160]), ('a round toaster pastry', [280, 180, 160, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a cubic block and a cylindrical jar of honey": [
+        "[('a cubic block', [50, 280, 180, 180]), ('a cylindrical jar of honey', [290, 260, 170, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a tall skyscraper and a short lamppost": [
+        "[('a tall skyscraper', [50, 20, 200, 472]), ('a short lamppost', [320, 280, 80, 212])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round watermelon and a square cutting board": [
+        "[('a round watermelon', [180, 150, 160, 160]), ('a square cutting board', [120, 320, 280, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The spherical globe and the teardrop droplet were the symbols of science and nature": [
+        "[('a spherical globe', [50, 120, 180, 180]), ('a teardrop droplet', [290, 140, 160, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The tall tree and the short shrub created a contrast in the garden": [
+        "[('a tall tree', [50, 30, 180, 400]), ('a short shrub', [300, 320, 160, 150])]\nBackground prompt: A realistic garden scene\nNegative prompt: "
+    ],
+    "The diamond ring and the teardrop necklace were the precious gifts from her beloved": [
+        "[('a diamond ring', [120, 200, 120, 120]), ('a teardrop necklace', [280, 180, 140, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a diamond brooch and a teardrop bracelet": [
+        "[('a diamond brooch', [80, 180, 160, 160]), ('a teardrop bracelet', [290, 200, 140, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a triangular slice of pizza and a pentagonal pizza box": [
+        "[('a triangular slice of pizza', [50, 180, 200, 180]), ('a pentagonal pizza box', [280, 120, 210, 260])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a big whale and a small dolphin": [
+        "[('a big whale', [20, 180, 320, 200]), ('a small dolphin', [360, 220, 130, 90])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a round doughnut and a square napkin": [
+        "[('a round doughnut', [156, 156, 200, 200]), ('a square napkin', [370, 300, 130, 130])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The oblong rug and the circular ottoman were arranged in the center of the living room": [
+        "[('an oblong rug', [106, 280, 300, 180]), ('a circular ottoman', [196, 180, 120, 120])]\nBackground prompt: A realistic living room scene\nNegative prompt: "
+    ],
+    "a round bagel and a square toaster": [
+        "[('a round bagel', [50, 200, 180, 180]), ('a square toaster', [280, 180, 190, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a short book and a long bookmark": [
+        "[('a short book', [120, 180, 180, 140]), ('a long bookmark', [320, 160, 40, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ]
+}

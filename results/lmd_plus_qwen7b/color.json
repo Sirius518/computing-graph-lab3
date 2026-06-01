@@ -1,0 +1,8 @@
+{
+  "method": "lmd_plus_qwen7b",
+  "category": "color",
+  "kind": "blip_vqa",
+  "score": 0.34904166666666664,
+  "n": 120,
+  "n_images": 120
+}

@@ -1,0 +1,8 @@
+{
+  "method": "lmd_plus_qwen7b",
+  "category": "shape",
+  "kind": "blip_vqa",
+  "score": 0.49951750000000017,
+  "n": 120,
+  "n_images": 120
+}

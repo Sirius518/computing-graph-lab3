@@ -1,0 +1,8 @@
+{
+  "method": "lmd_plus_qwen7b",
+  "category": "non_spatial",
+  "kind": "clip",
+  "score": 0.2721110506604115,
+  "n": 120,
+  "n_images": 120
+}

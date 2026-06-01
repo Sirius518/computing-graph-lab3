@@ -1,0 +1,302 @@
+{
+    "a blue bicycle and a red helmet": [
+        "[('a blue bicycle', [30, 180, 280, 260]), ('a red helmet', [340, 220, 140, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown backpack and a blue giraffe": [
+        "[('a brown backpack', [50, 280, 180, 200]), ('a blue giraffe', [280, 60, 200, 420])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue bench and a green cake": [
+        "[('a blue bench', [30, 280, 250, 150]), ('a green cake', [320, 300, 160, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown horse and a red orange": [
+        "[('a brown horse', [20, 120, 280, 300]), ('a red orange', [350, 320, 100, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown banana and a green horse": [
+        "[('a brown banana', [50, 200, 180, 80]), ('a green horse', [280, 150, 200, 250])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown cat and a gold clock": [
+        "[('a brown cat', [30, 220, 200, 250]), ('a gold clock', [300, 80, 160, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green apple and a blue backpack": [
+        "[('a green apple', [50, 200, 150, 150]), ('a blue backpack', [280, 120, 180, 260])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a yellow pencil and a red eraser": [
+        "[('a yellow pencil', [50, 180, 300, 40]), ('a red eraser', [370, 190, 100, 60])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue boat and a red book": [
+        "[('a blue boat', [30, 280, 220, 160]), ('a red book', [300, 320, 150, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue backpack and a red book": [
+        "[('a blue backpack', [50, 120, 200, 280]), ('a red book', [280, 200, 180, 240])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown banana and a green dog": [
+        "[('a brown banana', [50, 200, 180, 80]), ('a green dog', [280, 180, 200, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The man on the large black motorcycle has pink chaps": [
+        "[('a man', [180, 120, 152, 230]), ('a large black motorcycle', [100, 280, 312, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a white snow and a blue sled": [
+        "[('a blue sled', [120, 280, 272, 150])]\nBackground prompt: A realistic scene of white snow\nNegative prompt: "
+    ],
+    "A small brown kitchen with white wood floor": [
+        "[('a small brown kitchen', [40, 60, 432, 392])]\nBackground prompt: A realistic scene with white wood floor\nNegative prompt: "
+    ],
+    "a pink lipstick and a red blush": [
+        "[('a pink lipstick', [120, 200, 80, 180]), ('a red blush', [300, 220, 140, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red cat and a brown orange": [
+        "[('a red cat', [30, 120, 250, 280]), ('a brown orange', [320, 200, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A man in a gray jacket standing in a kitchen next to a black dog": [
+        "[('a man in a gray jacket', [50, 120, 180, 340]), ('a black dog', [260, 280, 160, 180])]\nBackground prompt: A realistic kitchen scene\nNegative prompt: "
+    ],
+    "a green banana and a brown bear": [
+        "[('a green banana', [50, 320, 180, 80]), ('a brown bear', [260, 120, 220, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue backpack and a brown giraffe": [
+        "[('a blue backpack', [30, 280, 180, 200]), ('a brown giraffe', [250, 50, 230, 430])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown backpack and a blue cow": [
+        "[('a brown backpack', [50, 180, 180, 220]), ('a blue cow', [270, 150, 210, 250])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A restroom features white and white checkered flooring and two toilets of which has a black seat and lid and the other a black seat and lid": [
+        "[('a toilet with black seat and lid', [80, 200, 160, 220]), ('a toilet with black seat and lid', [280, 200, 160, 220])]\nBackground prompt: A restroom with white and white checkered flooring\nNegative prompt: "
+    ],
+    "Kitchen scene, black counter top on one side, whitish on the other and grey sink with long neck faucet": [
+        "[('a black counter top', [0, 256, 256, 256]), ('a whitish counter top', [256, 256, 256, 256]), ('a grey sink', [300, 280, 120, 100]), ('a long neck faucet', [340, 180, 40, 100])]\nBackground prompt: A realistic kitchen scene\nNegative prompt: "
+    ],
+    "a brown bear and a blue boat": [
+        "[('a brown bear', [30, 280, 200, 180]), ('a blue boat', [280, 300, 210, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown bowl and a blue elephant": [
+        "[('a brown bowl', [50, 300, 180, 150]), ('a blue elephant', [260, 120, 220, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue bag and a green water bottle": [
+        "[('a blue bag', [50, 180, 200, 250]), ('a green water bottle', [300, 200, 120, 230])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red backpack and a blue orange": [
+        "[('a red backpack', [30, 120, 220, 280]), ('a blue orange', [300, 250, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green backpack and a blue banana": [
+        "[('a green backpack', [50, 120, 200, 280]), ('a blue banana', [300, 200, 160, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A kitchen with blue tile floor and white sloped ceiling": [
+        "[('a blue tile floor', [0, 350, 512, 162]), ('a white sloped ceiling', [0, 0, 512, 180])]\nBackground prompt: A kitchen\nNegative prompt: "
+    ],
+    "a brown apple and a green horse": [
+        "[('a brown apple', [50, 200, 150, 150]), ('a green horse', [250, 120, 220, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red book and a yellow vase": [
+        "[('a red book', [50, 280, 180, 140]), ('a yellow vase', [280, 200, 160, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue bowl and a brown elephant": [
+        "[('a blue bowl', [50, 320, 180, 140]), ('a brown elephant', [260, 120, 220, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a black cat and a brown mouse": [
+        "[('a black cat', [30, 120, 220, 280]), ('a brown mouse', [310, 300, 120, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A small white kitchen with brown wood floor": [
+        "[('a small white kitchen', [30, 50, 452, 340]), ('brown wood floor', [30, 390, 452, 122])]\nBackground prompt: A realistic interior scene\nNegative prompt: "
+    ],
+    "A black motorcycle is parked on grey cobblestones": [
+        "[('a black motorcycle', [120, 180, 280, 220])]\nBackground prompt: Grey cobblestones\nNegative prompt: "
+    ],
+    "a black apple and a green backpack": [
+        "[('a black apple', [50, 200, 150, 150]), ('a green backpack', [280, 120, 200, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A black and green tile bathroom with a yellow toilet and a black bucket on the floor": [
+        "[('a yellow toilet', [180, 120, 152, 280]), ('a black bucket', [370, 340, 100, 120])]\nBackground prompt: A black and green tile bathroom\nNegative prompt: "
+    ],
+    "a red backpack and a blue car": [
+        "[('a red backpack', [50, 180, 160, 200]), ('a blue car', [260, 200, 220, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red school bus and a green bag": [
+        "[('a red school bus', [20, 180, 320, 200]), ('a green bag', [370, 280, 120, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red backpack and a blue book": [
+        "[('a red backpack', [50, 120, 180, 260]), ('a blue book', [280, 200, 160, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A stainless steel oven sits between white cupboards with black counter tops while sun shines through the kitchen windows": [
+        "[('a stainless steel oven', [176, 220, 160, 240]), ('a white cupboard', [20, 180, 140, 280]), ('a white cupboard', [352, 180, 140, 280]), ('a black counter top', [20, 160, 472, 30]), ('a kitchen window', [180, 30, 152, 110])]\nBackground prompt: A realistic kitchen scene with sun shining through windows\nNegative prompt: "
+    ],
+    "a blue backpack and a red chair": [
+        "[('a blue backpack', [50, 180, 180, 220]), ('a red chair', [280, 150, 200, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green bench and a blue cake": [
+        "[('a green bench', [30, 280, 250, 180]), ('a blue cake', [320, 300, 160, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a black pen and a blue ink": [
+        "[('a black pen', [50, 180, 300, 40]), ('a blue ink', [370, 160, 100, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green bench and a red orange": [
+        "[('a green bench', [30, 280, 300, 180]), ('a red orange', [380, 350, 90, 90])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A green bathroom with a mirror and a pink sink": [
+        "[('a mirror', [156, 40, 200, 180]), ('a pink sink', [136, 280, 240, 180])]\nBackground prompt: A green bathroom\nNegative prompt: "
+    ],
+    "a red sun and a yellow sunset": [
+        "[('a red sun', [180, 30, 152, 152]), ('a yellow sunset', [0, 200, 512, 312])]\nBackground prompt: A realistic sky scene\nNegative prompt: "
+    ],
+    "a brown boat and a blue cat": [
+        "[('a brown boat', [30, 280, 250, 150]), ('a blue cat', [320, 300, 140, 130])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The white and yellow clock with a red roof reads 11:44": [
+        "[('a white and yellow clock with a red roof', [156, 128, 200, 256])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown orange and a red sheep": [
+        "[('a brown orange', [50, 200, 180, 180]), ('a red sheep', [280, 180, 200, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red cake and a blue suitcase": [
+        "[('a red cake', [50, 280, 180, 180]), ('a blue suitcase', [280, 200, 200, 260])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown acorn and a green leaf": [
+        "[('a brown acorn', [120, 280, 100, 100]), ('a green leaf', [280, 260, 140, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A bathroom with green tile and a red shower curtain": [
+        "[('green tile wall', [0, 0, 512, 320]), ('a red shower curtain', [180, 40, 200, 280])]\nBackground prompt: A bathroom interior\nNegative prompt: "
+    ],
+    "a blue sheep and a brown vase": [
+        "[('a blue sheep', [30, 180, 220, 250]), ('a brown vase', [320, 200, 140, 260])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "Two toilet stall, one blue and the other orange": [
+        "[('a blue toilet stall', [30, 100, 200, 350]), ('an orange toilet stall', [282, 100, 200, 350])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red hat and a black scarf": [
+        "[('a red hat', [50, 120, 180, 150]), ('a black scarf', [280, 200, 200, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red dog and a brown orange": [
+        "[('a red dog', [30, 150, 250, 280]), ('a brown orange', [320, 200, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "Bathroom scene with tan background and white accents": [
+        "[('a bathtub', [50, 280, 412, 180]), ('a sink', [180, 120, 152, 120]), ('a mirror', [190, 20, 132, 90])]\nBackground prompt: Bathroom scene with tan background and white accents\nNegative prompt: "
+    ],
+    "a blue backpack and a brown cow": [
+        "[('a blue backpack', [30, 180, 180, 220]), ('a brown cow', [240, 150, 250, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green bag and a blue water bottle": [
+        "[('a green bag', [50, 180, 200, 250]), ('a blue water bottle', [300, 200, 120, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red clock and a gold orange": [
+        "[('a red clock', [50, 120, 180, 180]), ('a gold orange', [300, 280, 150, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a white piano and a black bench": [
+        "[('a white piano', [30, 120, 320, 280]), ('a black bench', [100, 410, 200, 80])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green apple and a blue vase": [
+        "[('a green apple', [120, 280, 140, 140]), ('a blue vase', [300, 200, 120, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown bird and a blue bear": [
+        "[('a brown bird', [50, 80, 180, 160]), ('a blue bear', [270, 150, 220, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A pink bathroom with a mirror and a green sink": [
+        "[('a mirror', [156, 40, 200, 180]), ('a green sink', [176, 280, 160, 140])]\nBackground prompt: A pink bathroom\nNegative prompt: "
+    ],
+    "a green grass and a yellow dandelion": [
+        "[('green grass', [0, 350, 512, 162]), ('a yellow dandelion', [200, 180, 120, 170])]\nBackground prompt: A realistic outdoor scene\nNegative prompt: "
+    ],
+    "a red apple and a green train": [
+        "[('a red apple', [50, 300, 150, 150]), ('a green train', [250, 280, 230, 170])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue apple and a green cup": [
+        "[('a blue apple', [120, 200, 120, 120]), ('a green cup', [280, 180, 130, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown bear and a red book": [
+        "[('a brown bear', [30, 120, 280, 320]), ('a red book', [340, 300, 140, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue train and a red vase": [
+        "[('a blue train', [20, 280, 300, 180]), ('a red vase', [370, 320, 120, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red apple and a green suitcase": [
+        "[('a red apple', [50, 180, 120, 120]), ('a green suitcase', [220, 150, 240, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue pen and a black ink": [
+        "[('a blue pen', [50, 180, 300, 40]), ('a black ink', [200, 280, 120, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a yellow taxi and a black tire": [
+        "[('a yellow taxi', [30, 180, 300, 200]), ('a black tire', [370, 320, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A kitchen with white tile floor and blue sloped ceiling": [
+        "[('a white tile floor', [0, 350, 512, 162]), ('a blue sloped ceiling', [0, 0, 512, 180])]\nBackground prompt: A kitchen\nNegative prompt: "
+    ],
+    "A woman in a pink shirt and jeans holds a white umbrella in the rain": [
+        "[('a woman in a pink shirt and jeans', [156, 120, 200, 350]), ('a white umbrella', [130, 40, 252, 120])]\nBackground prompt: A realistic rainy outdoor scene\nNegative prompt: "
+    ],
+    "a green apple and a red suitcase": [
+        "[('a green apple', [50, 180, 120, 120]), ('a red suitcase', [220, 150, 240, 280])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown cup and a blue horse": [
+        "[('a brown cup', [50, 320, 120, 140]), ('a blue horse', [220, 150, 260, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A dining area features a wood table and chairs, a silver refrigerator and light brown cabinets": [
+        "[('a wood table', [120, 280, 272, 150]), ('a chair', [80, 260, 60, 120]), ('a chair', [372, 260, 60, 120]), ('a silver refrigerator', [10, 50, 100, 300]), ('light brown cabinets', [130, 50, 370, 180])]\nBackground prompt: A realistic dining area\nNegative prompt: "
+    ],
+    "a black squirrel and a brown nut": [
+        "[('a black squirrel', [50, 180, 200, 220]), ('a brown nut', [280, 320, 80, 80])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue envelope and a white stamp": [
+        "[('a blue envelope', [50, 150, 300, 200]), ('a white stamp', [280, 170, 60, 60])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown jacket and a black hat": [
+        "[('a brown jacket', [50, 120, 200, 280]), ('a black hat', [300, 80, 160, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue jay and a green parrot": [
+        "[('a blue jay', [30, 120, 180, 200]), ('a green parrot', [280, 140, 190, 210])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown book and a red sheep": [
+        "[('a brown book', [50, 300, 180, 140]), ('a red sheep', [280, 180, 200, 220])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a yellow taxi and a red tire": [
+        "[('a yellow taxi', [30, 180, 280, 200]), ('a red tire', [350, 320, 120, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a yellow bus and a green tree": [
+        "[('a yellow bus', [20, 280, 300, 180]), ('a green tree', [370, 120, 130, 340])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue banana and a green boat": [
+        "[('a blue banana', [50, 200, 180, 100]), ('a green boat', [280, 250, 200, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red apple and a green kiwi": [
+        "[('a red apple', [50, 180, 180, 180]), ('a green kiwi', [280, 200, 170, 170])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown bear and a blue vase": [
+        "[('a brown bear', [30, 150, 250, 300]), ('a blue vase', [320, 280, 120, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown chair and a red sheep": [
+        "[('a brown chair', [30, 180, 200, 280]), ('a red sheep', [270, 200, 210, 260])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a gold clock and a red orange": [
+        "[('a gold clock', [50, 120, 180, 220]), ('a red orange', [280, 200, 150, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a black dove and a white feather": [
+        "[('a black dove', [50, 120, 200, 180]), ('a white feather', [300, 200, 120, 160])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown snake and a green log": [
+        "[('a brown snake', [50, 320, 280, 60]), ('a green log', [180, 390, 300, 80])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a green banana and a brown giraffe": [
+        "[('a green banana', [30, 350, 180, 80]), ('a brown giraffe', [250, 50, 230, 420])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The man on the large pink motorcycle has black chaps": [
+        "[('a man', [180, 120, 152, 230]), ('a large pink motorcycle', [100, 280, 312, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red bear and a brown book": [
+        "[('a red bear', [50, 120, 200, 250]), ('a brown book', [300, 300, 150, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red bear and a brown train": [
+        "[('a red bear', [30, 180, 200, 250]), ('a brown train', [260, 200, 230, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a brown banana and a green giraffe": [
+        "[('a brown banana', [30, 350, 180, 80]), ('a green giraffe', [250, 50, 220, 400])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red stop sign and a white line": [
+        "[('a red stop sign', [156, 50, 200, 200]), ('a white line', [0, 400, 512, 30])]\nBackground prompt: A realistic outdoor road scene\nNegative prompt: "
+    ],
+    "a gold cat and a brown clock": [
+        "[('a gold cat', [50, 180, 200, 250]), ('a brown clock', [300, 100, 160, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a blue giraffe and a brown vase": [
+        "[('a blue giraffe', [30, 45, 220, 420]), ('a brown vase', [310, 280, 150, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a red rose and a white carnation": [
+        "[('a red rose', [50, 150, 180, 280]), ('a white carnation', [280, 160, 180, 270])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ]
+}

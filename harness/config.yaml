@@ -1,0 +1,99 @@
+# =============================================================
+# 实验配置 —— 公平对比协议的"钉死变量"全部集中在这里
+# 改实验只改这个文件，保证所有方法用同一套设定
+# =============================================================
+
+experiment:
+  name: comp-t2i-comparison
+  seed_list: [0, 1, 2, 3]      # 每条 prompt 固定使用这组种子
+  # images_per_prompt = len(seed_list)
+
+# ---- 统一底座（公平对比的锚点）----
+base_model:
+  # 注意：runwayml/stable-diffusion-v1-5 已从 HF 下架，使用社区镜像之一：
+  #   "sd-legacy/stable-diffusion-v1-5"  或  "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  sd15_id: "sd-legacy/stable-diffusion-v1-5"
+  height: 512
+  width: 512
+  num_inference_steps: 50
+  guidance_scale: 7.5
+
+# ---- 统一规划器 LLM（本地优先，免 API；A100 跑得动）----
+planner:
+  backend: "local"                 # local | openai_compatible
+  local_model: "meta-llama/Llama-2-13b-chat-hf"
+  # 若改用免费 OpenAI 兼容端点（Gemini/GLM/OpenRouter/NVIDIA）：
+  openai_base_url: ""
+  openai_model: ""
+  api_key_env: "OPENAI_API_KEY"
+
+# ---- Benchmark：T2I-CompBench 数据与子集抽样 ----
+benchmark:
+  repo_dir: "methods/T2I-CompBench"               # A100 上 clone 到这里
+  dataset_dir: "methods/T2I-CompBench/examples/dataset"
+  split: "val"
+  sample_per_category: 100                        # 每子类抽样条数（控制算力）
+  sample_seed: 1234                               # 抽样本身的随机种子（保证可复现）
+  # 子类 -> dataset 文件名。【上 A100 clone 仓库后务必核对真实文件名】
+  categories:
+    color:        "color_val.txt"
+    shape:        "shape_val.txt"
+    texture:      "texture_val.txt"
+    non_spatial:  "non_spatial_val.txt"
+    spatial:      "spatial_val.txt"
+    numeracy:     "numeracy_val.txt"
+    complex:      "complex_val.txt"
+  # Phase 1 先只做这几组（BLIP-VQA + CLIP，不需要 detectron2）
+  phase1_categories: ["color", "shape", "texture", "non_spatial"]
+
+# ---- 评测器：每个子类用哪种打分器 ----
+evaluators:
+  color:       { kind: "blip_vqa" }
+  shape:       { kind: "blip_vqa" }
+  texture:     { kind: "blip_vqa" }
+  non_spatial: { kind: "clip" }
+  spatial:     { kind: "unidet_2d" }    # Phase 2（需 detectron2/UniDet）
+  numeracy:    { kind: "unidet_num" }   # Phase 2
+  complex:     { kind: "three_in_one" } # Phase 2
+
+# ---- 要对比的方法 ----
+methods:
+  - name: "sd15_baseline"
+    kind: "baseline"
+  - name: "lmd_plus"
+    kind: "external"
+    repo_dir: "methods/LLM-groundedDiffusion"
+  - name: "rpg"
+    kind: "external"
+    repo_dir: "methods/RPG-DiffusionMaster"
+  # ---- 消融变体（仅追加,不改主方法/锁定变量;前30条子集）----
+  # 消融C 规划器LLM消融:规划器 qwen-max -> qwen-2.5-7b(同族小模型,只变能力)
+  - name: "lmd_plus_qwen7b"
+    kind: "external"
+    repo_dir: "methods/LLM-groundedDiffusion"
+  - name: "rpg_qwen7b"
+    kind: "external"
+    repo_dir: "methods/RPG-DiffusionMaster"
+  # 消融D RPG base_ratio 扫描(0.5=主rpg;只读复用主规划缓存)
+  - name: "rpg_br00"
+    kind: "external"
+    repo_dir: "methods/RPG-DiffusionMaster"
+  - name: "rpg_br03"
+    kind: "external"
+    repo_dir: "methods/RPG-DiffusionMaster"
+  - name: "rpg_br07"
+    kind: "external"
+    repo_dir: "methods/RPG-DiffusionMaster"
+  - name: "rpg_br09"
+    kind: "external"
+    repo_dir: "methods/RPG-DiffusionMaster"
+  # 可选第 3 个（只做 2D 分支）：
+  # - name: "layoutgpt"
+  #   kind: "external"
+  #   repo_dir: "methods/LayoutGPT"
+
+# ---- 输出路径 ----
+paths:
+  prompts_dir: "data/prompts"   # 抽样出的子集 <category>.txt
+  images_dir:  "data/images"    # <method>/<category>/samples/<prompt>_<idx>.png
+  results_dir: "results"        # <method>/<category>.json

@@ -1,0 +1,30 @@
+# 生成的图片（~3.4G，可由代码+规划缓存+固定种子复现；原图走网盘）
+data/images/
+
+# 作业附件（>100MB，超 GitHub 单文件上限）
+*.pptx
+
+# 模型权重（安全网：本仓库不该有；如不慎下载到仓库内则忽略）
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 运行日志 / 临时
+logs/
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+.ipynb_checkpoints/
+*.swp
+
+# 说明：methods/(改过的第三方代码)、results/(分数+分析+曲线)、data/prompts/
+#       均【保留入库】以便组员开箱复现。

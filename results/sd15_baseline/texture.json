@@ -1,0 +1,8 @@
+{
+  "method": "sd15_baseline",
+  "category": "texture",
+  "kind": "blip_vqa",
+  "score": 0.410248,
+  "n": 400,
+  "n_images": 400
+}

@@ -1,0 +1,8 @@
+{
+  "method": "rpg_qwen7b",
+  "category": "non_spatial",
+  "kind": "clip",
+  "score": 0.29554030286769073,
+  "n": 120,
+  "n_images": 120
+}

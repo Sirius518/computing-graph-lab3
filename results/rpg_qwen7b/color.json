@@ -1,0 +1,8 @@
+{
+  "method": "rpg_qwen7b",
+  "category": "color",
+  "kind": "blip_vqa",
+  "score": 0.23637499999999995,
+  "n": 120,
+  "n_images": 120
+}

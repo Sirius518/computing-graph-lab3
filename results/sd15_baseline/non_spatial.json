@@ -1,0 +1,8 @@
+{
+  "method": "sd15_baseline",
+  "category": "non_spatial",
+  "kind": "clip",
+  "score": 0.3117709932848811,
+  "n": 400,
+  "n_images": 400
+}

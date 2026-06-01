@@ -1,0 +1,8 @@
+{
+  "method": "sd15_baseline",
+  "category": "color",
+  "kind": "blip_vqa",
+  "score": 0.3661829999999998,
+  "n": 400,
+  "n_images": 400
+}

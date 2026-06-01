@@ -1,0 +1,8 @@
+{
+  "method": "lmd_plus_qwen7b",
+  "category": "texture",
+  "kind": "blip_vqa",
+  "score": 0.5152941666666666,
+  "n": 120,
+  "n_images": 120
+}

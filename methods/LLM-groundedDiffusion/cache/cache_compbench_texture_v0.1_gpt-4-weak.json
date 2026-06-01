@@ -1,0 +1,92 @@
+{
+    "a rubber eraser and a leather belt": [
+        "[('a rubber eraser', [123, 245, 115, 105]), ('a leather belt', [320, 250, 100, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "rubber gloves and leather gloves": [
+        "[('rubber gloves', [100, 200, 150, 100]), ('leather gloves', [300, 200, 150, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The glass vase and metallic watering can hold the wooden flowers on the fabric windowsill": [
+        "[('a glass vase', [123, 196, 159, 127]), ('a metallic watering can', [310, 197, 126, 126]), ('wooden flowers', [120, 210, 165, 115]), ('wooden flowers', [305, 211, 128, 114]), ('fabric windowsill', [20, 350, 472, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a plastic bag and a fluffy rug": [
+        "[('a plastic bag', [256, 281, 100, 100]), ('a fluffy rug', [100, 100, 312, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a fabric scarf and a leather hat": [
+        "[('a fabric scarf', [102, 345, 145, 98]), ('a leather hat', [330, 342, 140, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a metallic spoon and a glass window": [
+        "[('a metallic spoon', [350, 240, 110, 80]), ('a glass window', [20, 100, 480, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a fabric rug and a fluffy pillow": [
+        "[('a fabric rug', [105, 250, 302, 150]), ('a fluffy pillow', [200, 350, 105, 105])]\nBackground prompt: A realistic indoor scene\nNegative prompt: "
+    ],
+    "The glass baking dish and wooden spoon bake the metallic lasagna for the fluffy dinner party": [
+        "[('a glass baking dish', [152, 185, 198, 198]), ('a wooden spoon', [300, 280, 100, 100])]\nBackground prompt: A scene for a fluffy dinner party\nNegative prompt: metal lasagna"
+    ],
+    "a fabric bag and a leather chair": [
+        "[('a fabric bag', [102, 123, 209, 187]), ('a leather chair', [286, 100, 216, 292])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "rubber gloves and a wooden spoon": [
+        "[('rubber gloves', [152, 107, 203, 151]), ('a wooden spoon', [329, 152, 123, 148])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a rubber ball and a glass mirror": [
+        "[('a rubber ball', [213, 189, 115, 115]), ('a glass mirror', [348, 190, 138, 114])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a fluffy hat and a glass plate": [
+        "[('a fluffy hat', [235, 105, 140, 160]), ('a glass plate', [305, 200, 100, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "rubber mat and a glass bowl": [
+        "[('a rubber mat', [104, 235, 304, 173]), ('a glass bowl', [232, 312, 245, 128])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a metallic car and a leather shoes": [
+        "[('a metallic car', [135, 180, 240, 150]), ('a pair of leather shoes', [320, 320, 150, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The leather belt and fluffy scarf hang on the metallic hook by the glass mirror": [
+        "[('a leather belt', [152, 242, 100, 50]), ('a fluffy scarf', [300, 242, 100, 50]), ('a glass mirror', [200, 180, 100, 200]), ('a metallic hook', [190, 150, 30, 100])]\nBackground prompt: The interior of a room with a glass mirror and metallic hook\nNegative prompt: "
+    ],
+    "a wooden table and a fabric blanket": [
+        "[('a wooden table', [150, 100, 212, 250]), ('a fabric blanket', [100, 250, 312, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a fluffy towel and a glass jar": [
+        "[('a fluffy towel', [123, 245, 265, 150]), ('a glass jar', [302, 200, 110, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a fabric pants and a fluffy blanket": [
+        "[('fabric pants', [123, 300, 265, 115]), ('a fluffy blanket', [298, 288, 200, 140])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a rubber band and a wooden toy": [
+        "[('a rubber band', [152, 200, 110, 105]), ('a wooden toy', [300, 250, 100, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a plastic chair and a wooden chair": [
+        "[('a plastic chair', [156, 203, 154, 154]), ('a wooden chair', [358, 203, 154, 154])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a plastic cup and a leather hat": [
+        "[('a plastic cup', [205, 281, 100, 100]), ('a leather hat', [360, 240, 110, 130])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a rubber tire and a metallic key": [
+        "[('a rubber tire', [152, 203, 198, 152]), ('a metallic key', [360, 150, 80, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a metallic fork and a wooden desk": [
+        "[('a metallic fork', [156, 240, 100, 100]), ('a wooden desk', [100, 150, 300, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a plastic plate and a fluffy hat": [
+        "[('a plastic plate', [120, 240, 251, 151]), ('a fluffy hat', [300, 280, 191, 131])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "wooden chopsticks and a glass cup": [
+        "[('wooden chopsticks', [123, 245, 158, 140]), ('a glass cup', [302, 260, 160, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "The leather journal and wooden pen rest on the fabric notebook for the metallic writer": [
+        "[('a leather journal', [150, 120, 200, 150]), ('a wooden pen', [300, 180, 80, 120]), ('a fabric notebook', [100, 250, 300, 180])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a wooden spoon and a glass bottle": [
+        "[('a wooden spoon', [241, 281, 110, 140]), ('a glass bottle', [361, 290, 109, 138])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a rubber ball and a fluffy towel": [
+        "[('a rubber ball', [234, 152, 145, 145]), ('a fluffy towel', [102, 289, 285, 115])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "a wooden jewelry box and a fluffy blanket": [
+        "[('a wooden jewelry box', [102, 105, 309, 203]), ('a fluffy blanket', [187, 321, 199, 148])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "rubber sole shoes and fluffy clouds": [
+        "[('rubber sole shoes', [210, 300, 100, 100]), ('fluffy clouds', [60, 50, 400, 100])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ]
+}

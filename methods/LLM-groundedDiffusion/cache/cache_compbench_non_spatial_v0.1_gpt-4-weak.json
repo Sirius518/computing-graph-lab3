@@ -1,0 +1,92 @@
+{
+    "A person is standing on a skateboard and performing tricks": [
+        "[('a person', [152, 235, 198, 167]), ('a skateboard', [148, 378, 202, 120])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A man is playing pool at the local bar": [
+        "[('a man', [263, 252, 150, 180]), ('a pool table', [158, 185, 200, 270])]\nBackground prompt: A realistic scene of a local bar\nNegative prompt: "
+    ],
+    "A person is sitting on a bench and watching people walk by": [
+        "[('a person', [165, 200, 180, 240]), ('people walking by', [100, 300, 300, 100])]\nBackground prompt: A realistic scene of a park or street with a bench\nNegative prompt: "
+    ],
+    "A couple is holding hands and walking through a park": [
+        "[('a couple', [150, 180, 200, 300]), ('hands', [170, 320, 100, 50])]\nBackground prompt: A realistic scene of a park\nNegative prompt: "
+    ],
+    "A dancer is practicing their routine, perfecting each step and movement": [
+        "[('a dancer', [152, 128, 209, 313])]\nBackground prompt: A realistic scene of a dancer practicing\nNegative prompt: "
+    ],
+    "A woman is practicing her painting skills in an art studio": [
+        "[('a woman', [128, 152, 256, 288]), ('paints', [180, 200, 180, 180])]\nBackground prompt: A realistic scene of an art studio\nNegative prompt: "
+    ],
+    "A person is looking at a map and trying to find their way": [
+        "[('a person', [142, 185, 228, 321]), ('a map', [123, 256, 300, 200])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A person is holding a glass of wine and enjoying a sunset": [
+        "[('a person', [182, 152, 160, 210]), ('a glass of wine', [250, 280, 80, 110])]\nBackground prompt: A scenic view of a sunset\nNegative prompt: "
+    ],
+    "The baker kneaded the dough before placing it in the oven to bake": [
+        "[('a baker', [150, 180, 180, 250]), ('dough', [200, 350, 100, 70]), ('oven', [300, 300, 150, 150])]\nBackground prompt: A kitchen scene\nNegative prompt: "
+    ],
+    "A child is playing with a toy boat at the beach": [
+        "[('a child', [152, 245, 198, 180]), ('a toy boat', [352, 320, 100, 60])]\nBackground prompt: A realistic beach scene\nNegative prompt: "
+    ],
+    "A man is holding a book and reading on a park bench": [
+        "[('a man', [118, 150, 274, 335]), ('a book', [176, 230, 100, 150])]\nBackground prompt: A realistic scene of a park bench\nNegative prompt: "
+    ],
+    "A person is walking with a friend and catching up on their lives": [
+        "[('a person', [123, 245, 159, 237]), ('a friend', [286, 245, 148, 237])]\nBackground prompt: A realistic outdoor scene\nNegative prompt: "
+    ],
+    "A person is running in a marathon and striving for a personal best": [
+        "[('a person', [215, 283, 182, 120])]\nBackground prompt: A realistic scene of a marathon\nNegative prompt: "
+    ],
+    "A person is walking with a friend and enjoying a conversation": [
+        "[('a person', [152, 200, 148, 250]), ('a friend', [250, 210, 150, 240])]\nBackground prompt: A realistic outdoor scene with people walking and conversing\nNegative prompt: "
+    ],
+    "A man is holding a violin and playing a beautiful melody": [
+        "[('a man', [215, 180, 130, 190]), ('a violin', [240, 220, 100, 150])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A woman is watching her child play at the playground": [
+        "[('a woman', [150, 180, 160, 200]), ('a child', [200, 220, 150, 180])]\nBackground prompt: A woman watching her child play at a playground\nNegative prompt: "
+    ],
+    "A person is jumping over a hurdle and training for a race": [
+        "[('a person', [165, 192, 178, 168]), ('a hurdle', [280, 285, 100, 100])]\nBackground prompt: A realistic training scene\nNegative prompt: "
+    ],
+    "A woman is speaking on the phone and pacing back and forth": [
+        "[('a woman', [165, 120, 200, 250]), ('a phone', [185, 190, 70, 110])]\nBackground prompt: A realistic indoor scene\nNegative prompt: "
+    ],
+    "A woman is sitting on a bench and writing in a journal": [
+        "[('a woman', [129, 182, 258, 285]), ('a journal', [213, 275, 100, 75])]\nBackground prompt: A realistic scene with a woman sitting on a bench\nNegative prompt: "
+    ],
+    "A woman is doing dishes in the kitchen": [
+        "[('a woman', [165, 187, 178, 213]), ('dishes', [103, 296, 307, 158])]\nBackground prompt: A realistic kitchen scene\nNegative prompt: "
+    ],
+    "The artist painted a stunning landscape of a waterfall cascading into a pool": [
+        "[('a waterfall', [123, 152, 267, 248]), ('a pool', [165, 360, 240, 135])]\nBackground prompt: A stunning landscape scene\nNegative prompt: "
+    ],
+    "The writer is brainstorming ideas for a new book": [
+        "[('the writer', [215, 245, 100, 130])]\nBackground prompt: A realistic indoor scene with a desk and chair\nNegative prompt: "
+    ],
+    "A man is running his fingers through his hair and looking stressed": [
+        "[('a man', [152, 192, 209, 258])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A storm is brewing in the distance": [
+        "[('storm clouds', [102, 102, 310, 308])]\nBackground prompt: A realistic scene with a storm brewing in the distance\nNegative prompt: "
+    ],
+    "The coach is giving a pep talk to the team before the game": [
+        "[('the coach', [132, 175, 245, 150]), ('a team', [30, 280, 450, 130])]\nBackground prompt: A realistic indoor scene\nNegative prompt: "
+    ],
+    "A person is holding a pencil and sketching a portrait": [
+        "[('a person', [150, 150, 200, 250]), ('a pencil', [200, 250, 50, 50]), ('a portrait', [100, 100, 300, 300])]\nBackground prompt: A realistic scene\nNegative prompt: "
+    ],
+    "A parent is comforting their child after a bad dream, holding them close and soothing their fears": [
+        "[('a parent', [105, 240, 265, 280]), ('a child', [150, 180, 220, 260])]\nBackground prompt: A realistic indoor scene\nNegative prompt: "
+    ],
+    "A scientist is conducting experiments in a high-tech lab": [
+        "[('a scientist', [245, 185, 120, 180]), ('an experiment setup', [100, 250, 312, 150])]\nBackground prompt: A high-tech lab\nNegative prompt: "
+    ],
+    "A man is fishing on a pier by the lake": [
+        "[('a man', [123, 300, 160, 200]), ('a fishing rod', [150, 350, 100, 150]), ('a lake', [0, 400, 512, 112])]\nBackground prompt: A realistic scene of a man fishing on a pier by the lake\nNegative prompt: "
+    ],
+    "A group of friends are sitting around a campfire and roasting marshmallows": [
+        "[('friends', [134, 167, 240, 185]), ('campfire', [105, 250, 295, 160]), ('marshmallow', [186, 320, 80, 70])]\nBackground prompt: A realistic outdoor scene with a campfire\nNegative prompt: "
+    ]
+}

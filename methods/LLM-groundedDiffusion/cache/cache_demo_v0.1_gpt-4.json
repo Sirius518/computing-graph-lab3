@@ -1,0 +1,11 @@
+{
+    "In an indoor scene, a blue cube directly above a red cube with a vase on the left of them": [
+        "[('a blue cube', [206, 50, 100, 100]), ('a red cube', [206, 170, 100, 100]), ('a vase', [50, 120, 80, 150])]\nBackground prompt: An indoor scene\nNegative prompt: "
+    ],
+    "A realistic photo of a wooden table without bananas in an indoor scene": [
+        "[('a wooden table', [56, 256, 400, 200])]\nBackground prompt: A realistic indoor scene\nNegative prompt: bananas"
+    ],
+    "A realistic image of a white deer and a gray bear in an empty factory scene": [
+        "[('a white deer', [30, 180, 200, 250]), ('a gray bear', [280, 160, 210, 270])]\nBackground prompt: A realistic empty factory scene\nNegative prompt: "
+    ]
+}
